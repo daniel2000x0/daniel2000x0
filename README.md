@@ -1,180 +1,122 @@
-<h1 align="center">Hi 👋, I'm Daniel Vanegas</h1>
+<div align="center">
 
-<p align="center">
-  <b>Full Stack Developer · Java | Angular | Spring Boot | React · Ecuador 🇪🇨</b>
-</p>
+<img src="https://github.com/daniel2000x0.png?size=160" alt="Avatar" width="110" />
 
-<p align="center">
-  Building end-to-end solutions, from responsive frontends to scalable backend systems.
-</p>
+# Daniel Vanegas
 
----
+**Full Stack Developer · Java · Spring Boot · Angular · React**  
+📍 Ecuador 🇪🇨 · End-to-end solutions, from responsive UIs to scalable APIs
 
-## 🧠 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-%40daniel2000x0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daniel2000x0)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/daniel-vanegas-8b7661350)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abel.ordovanegas@hotmail.com)
 
-- 🔭 Focused on **Full Stack Development & Distributed Systems**
-- 🧱 Strong interest in **Clean Architecture, DDD & Microservices**
-- ⚙️ Experience building **RESTful APIs with Spring Boot & NestJS**
-- 🎨 Frontend development with **Angular, React, PrimeNG & Bootstrap**
-- 🗄️ Passionate about **database design & optimization (PostgreSQL / MySQL)**
-- 📱 Mobile development with **Android Studio**
-- 🚀 Love working on **scalable, maintainable systems**
-- 💬 Ask me about **backend design, APIs, system design, or Java/Spring**
-
-📌 GitHub: [@daniel2000x0](https://github.com/daniel2000x0)
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👋 About me
 
-### 💻 Languages
-<p>
-  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-</p>
-
----
-
-### 🎨 Frontend Frameworks
-<p>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PrimeNG-DD0031?style=flat&logo=primeng&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white"/>
-</p>
+- 🔭 **Focus:** full stack development and distributed systems
+- 🧱 **Design:** Clean Architecture, Hexagonal (ports & adapters), DDD basics, SOLID
+- ⚙️ **Backend:** REST APIs with Spring Boot and NestJS — JWT, refresh tokens, RBAC, DTO validation
+- 🎨 **Frontend:** Angular, React, PrimeNG and Bootstrap
+- 🗄️ **Data:** PostgreSQL / MySQL schema design, normalization and query tuning
+- 📱 **Mobile:** Android Studio
+- 💬 **Ask me about:** backend design, APIs, system design or Java/Spring
 
 ---
 
-### ⚙️ Backend Frameworks
-<p>
-  <img src="https://img.shields.io/badge/Spring Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring Security-6DB33F?style=flat&logo=springsecurity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white"/>
-</p>
+## 🧰 Tech stack
+
+**Languages**  
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
+**Frontend**  
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PrimeNG](https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square&logo=primeng&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+**Backend**  
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+
+**Databases & cache**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**Platforms & tooling**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=black)
+
+<details>
+<summary>Testing & local Kubernetes tooling</summary>
+
+- **Testing:** JUnit 5, Mockito, Spring Boot Test, Testcontainers (PostgreSQL/MySQL), Selenium, Jest
+- **Local clusters:** Kind, Minikube, Docker Compose
+- **Focus:** testable architecture and dependency isolation
+
+</details>
 
 ---
 
-### 🗄️ Databases & Cache
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/>
-</p>
+## 🏗️ How I work
+
+- Layered and hexagonal architecture with clear boundaries between domain, application and infrastructure
+- Secure APIs: JWT + refresh tokens, role-based access control, validation and consistent error handling
+- Testable by design: unit, integration (Testcontainers) and E2E coverage
+- Relational data: normalization, indexes and query optimization
+- Delivery: containers with Docker, CI with Jenkins, cloud services on Azure
 
 ---
 
-### 🐳 Containerization & Orchestration
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker Compose-2496ED?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kind-326CE5?style=flat&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Minikube-326CE5?style=flat&logo=kubernetes&logoColor=white"/>
-</p>
+## 🚀 Selected projects
+
+| Project | Stack | Highlights |
+| --- | --- | --- |
+| [practice-nest](https://github.com/daniel2000x0/practice-nest) | NestJS, PostgreSQL, TypeORM | JWT auth, RBAC, products, cart, orders, invoices, Swagger and transactions |
+| [ecommerce-backend](https://github.com/daniel2000x0/ecommerce-backend) | NestJS, TypeScript | Scalable REST API with modular architecture, payments and billing |
+| [proyecto-solar-code-backend](https://github.com/daniel2000x0/proyecto-solar-code-backend) | Java 26, Spring Boot 4.1 | REST API for user management |
+| [frenix-frontend](https://github.com/daniel2000x0/frenix-frontend) | Angular 21, TypeScript | Modern ecommerce frontend |
+| [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-architecture) | Java | Ports & adapters architecture exercise |
 
 ---
 
-### 🛠️ Tools & Platforms
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
-</p>
+## 📊 GitHub activity
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=daniel2000x0&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub stats" width="47%" />
+<img src="https://streak-stats.demolab.com/?user=daniel2000x0&theme=dark&hide_border=true&border_radius=10&background=0d1117&currStreakNum=58a6ff&sideNums=c9d1d9&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681&fire=ff7b72&ring=30363d&disable_animations=true" alt="Contribution streak" width="47%" />
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daniel2000x0&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top languages" />
+
+</div>
 
 ---
 
-## 🧪 Testing & Quality Assurance
+## 📫 Contact
 
-- ✅ Unit Testing: **JUnit 5 / Mockito**
-- 🧩 Integration Testing: **Spring Boot Test**
-- 🐘 Database Testing: **Testcontainers (PostgreSQL/MySQL)**
-- 🌐 E2E Testing: **Selenium**
-- ⚡ Node Testing: **Jest (NestJS / Express)**
-- 📊 Focus: Testable architecture + dependency isolation
+- 💼 [LinkedIn](https://www.linkedin.com/in/daniel-vanegas-8b7661350)
+- ✉️ [abel.ordovanegas@hotmail.com](mailto:abel.ordovanegas@hotmail.com)
+- 🐙 [@daniel2000x0](https://github.com/daniel2000x0)
 
----
+> "A backend system is not just code — it's a design of reliability, scalability and trust."
 
-## 🧠 Architecture & Principles
-
-- 🏗️ Layered Architecture
-- 🧱 Hexagonal Architecture (Ports & Adapters)
-- 📦 Domain-Driven Design (DDD basics)
-- 🔐 Secure APIs (JWT, Role-based access control)
-- ⚙️ REST API design best practices
-- 📉 Database normalization & query optimization
-- 🧼 Clean Code + SOLID principles
-- ☁️ Cloud services integration
-
----
-
-## 🚀 Featured Projects
-
-> (Aquí puedes reemplazar con tus repos reales)
-
-### 🔹 Ecommerce Backend API
-- Spring Boot + PostgreSQL
-- Authentication (JWT)
-- Shopping Cart + Orders + Payments
-- Clean Architecture structure
-
-### 🔹 NestJS API System
-- Modular architecture
-- TypeORM integration
-- Transaction management (QueryRunner)
-- DTO validation & error handling
-
-### 🔹 Auth Microservice
-- JWT + Refresh Tokens
-- Role-based access control
-- Secure authentication flow
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=daniel2000x0&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=daniel2000x0&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=daniel2000x0&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/daniel-vanegas-8b7661350">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:abel.ordovanegas@hotmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 💡 Philosophy
-
-> "A backend system is not just code — it's a design of reliability, scalability, and trust."
-
----
-
-<p align="center">
-  <b>First make it work. Then make it right. Then make it fast.</b>
-</p>
+<p align="center"><b>First make it work. Then make it right. Then make it fast.</b></p>
