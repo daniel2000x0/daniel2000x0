@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="https://github.com/daniel2000x0.png?size=160" alt="Avatar" width="110" />
+<img src="assets/avatar.gif" alt="Abel Ordonez avatar" width="120" />
 
 # Abel Ordonez
 
-**Full Stack Developer · Java · Spring Boot · Angular · React**  
-📍 Ecuador 🇪🇨 · End-to-end solutions, from responsive UIs to scalable APIs
+**Full Stack Developer · Ecuador 🇪🇨**
+
+![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=1200&color=58A6FF&center=true&width=640&lines=Java+%26+Spring+Boot;NestJS+%26+Node.js;Angular+%26+React;REST+APIs+%26+microservices)
 
 [![GitHub](https://img.shields.io/badge/GitHub-%40daniel2000x0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/daniel2000x0)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square)](https://www.linkedin.com/in/daniel-vanegas-8b7661350)
@@ -97,13 +98,17 @@
 
 ## 🚀 Selected projects
 
-| Project | Stack | Highlights |
-| --- | --- | --- |
-| [practice-nest](https://github.com/daniel2000x0/practice-nest) | NestJS, PostgreSQL, TypeORM | JWT auth, RBAC, products, cart, orders, invoices, Swagger and transactions |
-| [ecommerce-backend](https://github.com/daniel2000x0/ecommerce-backend) | NestJS, TypeScript | Scalable REST API with modular architecture, payments and billing |
-| [proyecto-solar-code-backend](https://github.com/daniel2000x0/proyecto-solar-code-backend) | Java 26, Spring Boot 4.1 | REST API for user management |
-| [frenix-frontend](https://github.com/daniel2000x0/frenix-frontend) | Angular 21, TypeScript | Modern ecommerce frontend |
-| [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-architecture) | Java | Ports & adapters architecture exercise |
+<div align="center">
+
+<a href="https://github.com/daniel2000x0/practice-nest"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=practice-nest&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff" alt="practice-nest" width="46%" /></a>
+<a href="https://github.com/daniel2000x0/ecommerce-backend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=ecommerce-backend&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff" alt="ecommerce-backend" width="46%" /></a>
+
+<a href="https://github.com/daniel2000x0/proyecto-solar-code-backend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=proyecto-solar-code-backend&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff" alt="proyecto-solar-code-backend" width="46%" /></a>
+<a href="https://github.com/daniel2000x0/frenix-frontend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=frenix-frontend&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff" alt="frenix-frontend" width="46%" /></a>
+
+</div>
+
+Also: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-architecture) · [rickmorty-redis-cache-proxy-](https://github.com/daniel2000x0/rickmorty-redis-cache-proxy-)
 
 ---
 
