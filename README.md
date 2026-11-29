@@ -2,14 +2,14 @@
 
 <img src="https://github.com/daniel2000x0.png?size=160" alt="Avatar" width="110" />
 
-# Daniel Vanegas
+# Abel Ordonez
 
 **Full Stack Developer · Java · Spring Boot · Angular · React**  
 📍 Ecuador 🇪🇨 · End-to-end solutions, from responsive UIs to scalable APIs
 
-[![GitHub](https://img.shields.io/badge/GitHub-%40daniel2000x0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daniel2000x0)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/daniel-vanegas-8b7661350)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abel.ordovanegas@hotmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-%40daniel2000x0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/daniel2000x0)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square)](https://www.linkedin.com/in/daniel-vanegas-8b7661350)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abel.ordovanegas@hotmail.com)
 
 </div>
 
@@ -86,6 +86,15 @@
 
 ---
 
+## 🔎 Currently
+
+- 🔨 Building REST APIs with **Spring Boot** and **NestJS**
+- 📚 Deepening **DDD**, microservices and **Kubernetes**
+- 🧪 Practicing testable architecture with JUnit, Testcontainers and Jest
+- 📫 Open to backend and full-stack conversations
+
+---
+
 ## 🚀 Selected projects
 
 | Project | Stack | Highlights |
@@ -102,10 +111,10 @@
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=daniel2000x0&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub stats" width="47%" />
+<img src="https://github-stats-extended.vercel.app/api?username=daniel2000x0&show_icons=true&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff&include_all_commits=true" alt="GitHub stats" width="47%" />
 <img src="https://streak-stats.demolab.com/?user=daniel2000x0&theme=dark&hide_border=true&border_radius=10&background=0d1117&currStreakNum=58a6ff&sideNums=c9d1d9&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681&fire=ff7b72&ring=30363d&disable_animations=true" alt="Contribution streak" width="47%" />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daniel2000x0&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daniel2000x0&layout=compact&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
 
 </div>
 
