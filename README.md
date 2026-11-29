@@ -9,7 +9,7 @@
 ![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=1200&color=58A6FF&center=true&width=640&lines=Java+%26+Spring+Boot;NestJS+%26+Node.js;Angular+%26+React;REST+APIs+%26+microservices)
 
 <a href="https://github.com/daniel2000x0" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="40" /></a>
-<a href="https://www.linkedin.com/in/daniel-vanegas-8b7661350" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="40" /></a>
+<a href="https://www.linkedin.com/in/abel-ordonez-8b7661350" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="40" /></a>
 <a href="mailto:abel.ordovanegas@hotmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" width="40" /></a>
 
 </div>
@@ -126,7 +126,7 @@ Also: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-archite
 
 ## 📫 Contact
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/daniel-vanegas-8b7661350)
+- 💼 [LinkedIn](https://www.linkedin.com/in/abel-ordonez-8b7661350)
 - ✉️ [abel.ordovanegas@hotmail.com](mailto:abel.ordovanegas@hotmail.com)
 - 🐙 [@daniel2000x0](https://github.com/daniel2000x0)
 
