@@ -15,10 +15,9 @@
 <a href="mailto:abel.ordovanegas@hotmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" width="40" /></a>
 <a href="https://discord.com/users/1121550274201399317" target="_blank"><img src="https://skillicons.dev/icons?i=discord&theme=dark" alt="Discord" width="40" /></a>
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-e177f0?style=for-the-badge" alt="Status online" />
-<img src="https://img.shields.io/badge/FULL%20STACK-ONLINE-753fb1?style=for-the-badge" alt="Full stack online" />
-<img src="https://img.shields.io/badge/CLEAN%20CODE-ONLINE-c73971?style=for-the-badge" alt="Clean code online" />
 <img src="https://img.shields.io/badge/Discord-ADD%20ME-e177f0?style=for-the-badge&logo=discord&logoColor=white" alt="Discord add me" />
+
+**🟢 Open to backend / full-stack roles · Cuenca, Ecuador (UTC-5)**
 
 <img src="assets/web-divider.svg" alt="Animated divider" width="100%" />
 
@@ -35,6 +34,7 @@
 - 🗄️ **Data:** PostgreSQL / MySQL schema design, normalization and query tuning
 - 📱 **Mobile:** Android Studio
 - 💬 **Ask me about:** backend design, APIs, system design or Java/Spring
+- 🚀 **Open to:** backend / full-stack roles (remote or Cuenca) · UTC-5
 
 ---
 
@@ -96,14 +96,9 @@
 - Relational data: normalization, indexes and query optimization
 - Delivery: containers with Docker, CI with Jenkins, cloud services on Azure
 
----
+<img src="assets/architecture.svg" alt="Hexagonal architecture layers" width="100%" />
 
-## 🔎 Currently
-
-- 🔨 Building REST APIs with **Spring Boot** and **NestJS**
-- 📚 Deepening **DDD**, microservices and **Kubernetes**
-- 🧪 Practicing testable architecture with JUnit, Testcontainers and Jest
-- 📫 Open to backend and full-stack conversations
+_Evidence: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-architecture) · [practice-nest](https://github.com/daniel2000x0/practice-nest)_
 
 ---
 
@@ -111,13 +106,22 @@
 
 <div align="center">
 
-<a href="https://github.com/daniel2000x0/practice-nest"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=practice-nest&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe&icon_color=6acadf" alt="practice-nest" width="46%" /></a>
-<a href="https://github.com/daniel2000x0/ecommerce-backend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=ecommerce-backend&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe&icon_color=6acadf" alt="ecommerce-backend" width="46%" /></a>
+<a href="https://github.com/daniel2000x0/practice-nest"><img src="assets/pin-practice-nest.svg" alt="practice-nest card" width="100%" /></a>
 
-<a href="https://github.com/daniel2000x0/proyecto-solar-code-backend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=proyecto-solar-code-backend&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe&icon_color=6acadf" alt="proyecto-solar-code-backend" width="46%" /></a>
-<a href="https://github.com/daniel2000x0/frenix-frontend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=frenix-frontend&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe&icon_color=6acadf" alt="frenix-frontend" width="46%" /></a>
+<a href="https://github.com/daniel2000x0/ecommerce-backend"><img src="assets/pin-ecommerce-backend.svg" alt="ecommerce-backend card" width="100%" /></a>
+
+<a href="https://github.com/daniel2000x0/proyecto-solar-code-backend"><img src="assets/pin-proyecto-solar-code-backend.svg" alt="proyecto-solar-code-backend card" width="100%" /></a>
+
+<a href="https://github.com/daniel2000x0/frenix-frontend"><img src="assets/pin-frenix-frontend.svg" alt="frenix-frontend card" width="100%" /></a>
 
 </div>
+
+| Proyecto | Impacto |
+| :--- | :--- |
+| **[practice-nest](https://github.com/daniel2000x0/practice-nest)** | API de e-commerce con JWT, RBAC, carrito, órdenes, facturación y Swagger; transacciones con TypeORM. |
+| **[ecommerce-backend](https://github.com/daniel2000x0/ecommerce-backend)** | API REST modular en NestJS con autenticación JWT, pagos y facturación. |
+| **[proyecto-solar-code-backend](https://github.com/daniel2000x0/proyecto-solar-code-backend)** | API REST de gestión de usuarios construida con Spring Boot y Java. |
+| **[frenix-frontend](https://github.com/daniel2000x0/frenix-frontend)** | Frontend moderno de e-commerce construido con Angular 21. |
 
 Also: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-architecture) · [rickmorty-redis-cache-proxy-](https://github.com/daniel2000x0/rickmorty-redis-cache-proxy-)
 
@@ -129,10 +133,11 @@ Also: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-archite
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=daniel2000x0&show_icons=true&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe&icon_color=6acadf&include_all_commits=true" alt="GitHub stats" width="47%" />
-<img src="https://streak-stats.demolab.com/?user=daniel2000x0&theme=dark&hide_border=true&border_radius=10&background=753fb1&currStreakNum=e177f0&sideNums=f9fcfe&currStreakLabel=f9fcfe&sideLabels=f9fcfe&dates=6acadf&fire=c73971&ring=e177f0&disable_animations=true" alt="Contribution streak" width="47%" />
+<img src="assets/stats.svg" alt="GitHub stats" width="100%" />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daniel2000x0&layout=compact&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe" alt="Top languages" />
+<img src="assets/streak.svg" alt="Contribution streak" width="100%" />
+
+<img src="assets/top-langs.svg" alt="Top languages" width="100%" />
 
 </div>
 
@@ -157,6 +162,8 @@ Also: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-archite
 - 🎮 [Discord](https://discord.com/users/1121550274201399317)
 - ✉️ [abel.ordovanegas@hotmail.com](mailto:abel.ordovanegas@hotmail.com)
 - 🐙 [@daniel2000x0](https://github.com/daniel2000x0)
+
+💬 **Looking for backend/full-stack collaborations?** Ping me on [Discord](https://discord.com/users/1121550274201399317) or [LinkedIn](https://www.linkedin.com/in/abel-ordonez-8b7661350).
 
 > "A backend system is not just code — it's a design of reliability, scalability and trust."
 

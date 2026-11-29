@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="285" viewBox="0 0 760 285" role="img" aria-label="Contribution streak">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e177f0"/>
+      <stop offset="100%" stop-color="#c73971"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="758" height="283" rx="20" fill="#753fb1"/>
+  <rect x="1" y="1" width="758" height="283" rx="20" fill="none" stroke="url(#edge)" stroke-opacity="0.65" stroke-width="2"/>
+  <rect x="0" y="26" width="7" height="233" rx="4" fill="#6acadf" fill-opacity="0.9"/>
+  <text x="32" y="58" fill="#e177f0" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700">Contribution streak</text><text x="32" y="115" fill="#f9fcfe" fill-opacity="0.85" font-family="Segoe UI,Arial,sans-serif" font-size="26">Current streak</text><text x="728" y="115" text-anchor="end" fill="#e177f0" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">1 days</text><text x="32" y="160" fill="#f9fcfe" fill-opacity="0.85" font-family="Segoe UI,Arial,sans-serif" font-size="26">Longest streak</text><text x="728" y="160" text-anchor="end" fill="#6acadf" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">14 days</text><text x="32" y="205" fill="#f9fcfe" fill-opacity="0.85" font-family="Segoe UI,Arial,sans-serif" font-size="26">Contributions (1y)</text><text x="728" y="205" text-anchor="end" fill="#c73971" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">160</text><text x="32" y="252" fill="#f9fcfe" fill-opacity="0.7" font-family="Segoe UI,Arial,sans-serif" font-size="17">51 active days in the last year</text>
+</svg>

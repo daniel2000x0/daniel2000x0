@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="190" viewBox="0 0 820 190" role="img" aria-label="Hexagonal architecture layers: domain, application and infrastructure">
+  <rect x="1" y="1" width="818" height="188" rx="18" fill="#753fb1"/>
+  <rect x="1" y="1" width="818" height="188" rx="18" fill="none" stroke="#e177f0" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="24" y="38" fill="#e177f0" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Ports &amp; adapters · clean boundaries</text>
+
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="24" y="62" width="226" height="98" rx="14" fill="#f9fcfe" fill-opacity="0.08" stroke="#6acadf" stroke-width="2"/>
+    <text x="137" y="100" text-anchor="middle" fill="#6acadf" font-size="23" font-weight="700">Domain</text>
+    <text x="137" y="130" text-anchor="middle" fill="#f9fcfe" font-size="17">entities · rules · DDD</text>
+
+    <rect x="297" y="62" width="226" height="98" rx="14" fill="#f9fcfe" fill-opacity="0.08" stroke="#e177f0" stroke-width="2"/>
+    <text x="410" y="100" text-anchor="middle" fill="#e177f0" font-size="23" font-weight="700">Application</text>
+    <text x="410" y="130" text-anchor="middle" fill="#f9fcfe" font-size="17">use cases · ports</text>
+
+    <rect x="570" y="62" width="226" height="98" rx="14" fill="#f9fcfe" fill-opacity="0.08" stroke="#c73971" stroke-width="2"/>
+    <text x="683" y="100" text-anchor="middle" fill="#c73971" font-size="23" font-weight="700">Infrastructure</text>
+    <text x="683" y="130" text-anchor="middle" fill="#f9fcfe" font-size="17">REST · DB · Docker</text>
+
+    <path d="M254 111 L291 111 M527 111 L564 111" stroke="#f9fcfe" stroke-opacity="0.8" stroke-width="3" marker-end="url(#arrow)"/>
+    <defs>
+      <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+        <path d="M0 0 L8 4 L0 8 Z" fill="#f9fcfe"/>
+      </marker>
+    </defs>
+  </g>
+</svg>
