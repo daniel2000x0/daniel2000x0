@@ -1,16 +1,24 @@
 <div align="center">
 
+<img src="assets/hero-banner.svg" alt="Spider-Sense banner" width="100%" />
+
 <img src="assets/avatar.gif" alt="Abel Ordonez avatar" width="120" />
 
 # Abel Ordonez
 
 **Full Stack Developer · Ecuador 🇪🇨**
 
-![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=1200&color=58A6FF&center=true&width=640&lines=Java+%26+Spring+Boot;NestJS+%26+Node.js;Angular+%26+React;REST+APIs+%26+microservices)
+![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=1200&color=E177F0&center=true&width=640&lines=Java+%26+Spring+Boot;NestJS+%26+Node.js;Angular+%26+React;REST+APIs+%26+microservices)
 
 <a href="https://github.com/daniel2000x0" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="40" /></a>
 <a href="https://www.linkedin.com/in/abel-ordonez-8b7661350" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="40" /></a>
 <a href="mailto:abel.ordovanegas@hotmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" width="40" /></a>
+
+<img src="https://img.shields.io/badge/SPIDER--SENSE-ACTIVE-e177f0?style=for-the-badge" alt="Spider-Sense active" />
+<img src="https://img.shields.io/badge/FULL%20STACK-ONLINE-753fb1?style=for-the-badge" alt="Full stack online" />
+<img src="https://img.shields.io/badge/CLEAN%20CODE-ONLINE-c73971?style=for-the-badge" alt="Clean code online" />
+
+<img src="assets/web-divider.svg" alt="Web divider" width="100%" />
 
 </div>
 
@@ -27,6 +35,8 @@
 - 💬 **Ask me about:** backend design, APIs, system design or Java/Spring
 
 ---
+
+<img src="assets/web-divider.svg" alt="Web divider" width="100%" />
 
 ## 🧰 Tech stack
 
@@ -99,11 +109,11 @@
 
 <div align="center">
 
-<a href="https://github.com/daniel2000x0/practice-nest"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=practice-nest&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff" alt="practice-nest" width="46%" /></a>
-<a href="https://github.com/daniel2000x0/ecommerce-backend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=ecommerce-backend&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff" alt="ecommerce-backend" width="46%" /></a>
+<a href="https://github.com/daniel2000x0/practice-nest"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=practice-nest&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe&icon_color=6acadf" alt="practice-nest" width="46%" /></a>
+<a href="https://github.com/daniel2000x0/ecommerce-backend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=ecommerce-backend&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe&icon_color=6acadf" alt="ecommerce-backend" width="46%" /></a>
 
-<a href="https://github.com/daniel2000x0/proyecto-solar-code-backend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=proyecto-solar-code-backend&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff" alt="proyecto-solar-code-backend" width="46%" /></a>
-<a href="https://github.com/daniel2000x0/frenix-frontend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=frenix-frontend&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff" alt="frenix-frontend" width="46%" /></a>
+<a href="https://github.com/daniel2000x0/proyecto-solar-code-backend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=proyecto-solar-code-backend&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe&icon_color=6acadf" alt="proyecto-solar-code-backend" width="46%" /></a>
+<a href="https://github.com/daniel2000x0/frenix-frontend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=daniel2000x0&repo=frenix-frontend&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe&icon_color=6acadf" alt="frenix-frontend" width="46%" /></a>
 
 </div>
 
@@ -111,14 +121,16 @@ Also: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-archite
 
 ---
 
+<img src="assets/web-divider.svg" alt="Web divider" width="100%" />
+
 ## 📊 GitHub activity
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=daniel2000x0&show_icons=true&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff&include_all_commits=true" alt="GitHub stats" width="47%" />
-<img src="https://streak-stats.demolab.com/?user=daniel2000x0&theme=dark&hide_border=true&border_radius=10&background=0d1117&currStreakNum=58a6ff&sideNums=c9d1d9&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681&fire=ff7b72&ring=30363d&disable_animations=true" alt="Contribution streak" width="47%" />
+<img src="https://github-stats-extended.vercel.app/api?username=daniel2000x0&show_icons=true&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe&icon_color=6acadf&include_all_commits=true" alt="GitHub stats" width="47%" />
+<img src="https://streak-stats.demolab.com/?user=daniel2000x0&theme=dark&hide_border=true&border_radius=10&background=753fb1&currStreakNum=e177f0&sideNums=f9fcfe&currStreakLabel=f9fcfe&sideLabels=f9fcfe&dates=6acadf&fire=c73971&ring=e177f0&disable_animations=true" alt="Contribution streak" width="47%" />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daniel2000x0&layout=compact&hide_border=true&border_radius=10&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=daniel2000x0&layout=compact&hide_border=true&border_radius=10&bg_color=753fb1&title_color=e177f0&text_color=f9fcfe" alt="Top languages" />
 
 </div>
 
@@ -129,7 +141,7 @@ Also: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-archite
 <div align="center">
 
 <a href="https://leetcode.com/u/daniel2000x0/">
-  <img src="https://leetcard.jacoblin.cool/daniel2000x0?theme=dark&ext=heatmap" alt="LeetCode stats and heatmap" />
+  <img src="https://leetcard.jacoblin.cool/daniel2000x0?theme=dark&ext=heatmap&colors=753fb1,e177f0,f9fcfe,f9fcfe,c73971,e177f0,6acadf,f9fcfe&radius=20" alt="LeetCode stats and heatmap" />
 </a>
 
 </div>
