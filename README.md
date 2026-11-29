@@ -13,10 +13,12 @@
 <a href="https://github.com/daniel2000x0" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="40" /></a>
 <a href="https://www.linkedin.com/in/abel-ordonez-8b7661350" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="40" /></a>
 <a href="mailto:abel.ordovanegas@hotmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" width="40" /></a>
+<a href="https://discord.com/users/1121550274201399317" target="_blank"><img src="https://skillicons.dev/icons?i=discord&theme=dark" alt="Discord" width="40" /></a>
 
 <img src="https://img.shields.io/badge/SPIDER--SENSE-ACTIVE-e177f0?style=for-the-badge" alt="Spider-Sense active" />
 <img src="https://img.shields.io/badge/FULL%20STACK-ONLINE-753fb1?style=for-the-badge" alt="Full stack online" />
 <img src="https://img.shields.io/badge/CLEAN%20CODE-ONLINE-c73971?style=for-the-badge" alt="Clean code online" />
+<img src="https://img.shields.io/badge/Discord-ADD%20ME-e177f0?style=for-the-badge&logo=discord&logoColor=white" alt="Discord add me" />
 
 <img src="assets/web-divider.svg" alt="Web divider" width="100%" />
 
@@ -152,6 +154,7 @@ Also: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-archite
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/abel-ordonez-8b7661350)
 - 🧠 [LeetCode](https://leetcode.com/u/daniel2000x0/)
+- 🎮 [Discord](https://discord.com/users/1121550274201399317)
 - ✉️ [abel.ordovanegas@hotmail.com](mailto:abel.ordovanegas@hotmail.com)
 - 🐙 [@daniel2000x0](https://github.com/daniel2000x0)
 
