@@ -124,9 +124,22 @@ Also: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-archite
 
 ---
 
+## 🧠 LeetCode
+
+<div align="center">
+
+<a href="https://leetcode.com/u/daniel2000x0/">
+  <img src="https://leetcard.jacoblin.cool/daniel2000x0?theme=dark&ext=heatmap" alt="LeetCode stats and heatmap" />
+</a>
+
+</div>
+
+---
+
 ## 📫 Contact
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/abel-ordonez-8b7661350)
+- 🧠 [LeetCode](https://leetcode.com/u/daniel2000x0/)
 - ✉️ [abel.ordovanegas@hotmail.com](mailto:abel.ordovanegas@hotmail.com)
 - 🐙 [@daniel2000x0](https://github.com/daniel2000x0)
 
