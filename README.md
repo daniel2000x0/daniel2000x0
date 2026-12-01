@@ -14,6 +14,7 @@
 <a href="https://www.linkedin.com/in/abel-ordonez-8b7661350" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="40" /></a>
 <a href="mailto:abel.ordovanegas@hotmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" width="40" /></a>
 <a href="https://discord.com/users/1121550274201399317" target="_blank"><img src="https://skillicons.dev/icons?i=discord&theme=dark" alt="Discord" width="40" /></a>
+<a href="https://x.com/abeladoorxrj" target="_blank"><img src="https://skillicons.dev/icons?i=x&theme=dark" alt="X / Twitter" width="40" /></a>
 
 <img src="https://img.shields.io/badge/Discord-ADD%20ME-e177f0?style=for-the-badge&logo=discord&logoColor=white" alt="Discord add me" />
 
@@ -160,10 +161,11 @@ Also: [Hexagonal-architecture](https://github.com/daniel2000x0/Hexagonal-archite
 - 💼 [LinkedIn](https://www.linkedin.com/in/abel-ordonez-8b7661350)
 - 🧠 [LeetCode](https://leetcode.com/u/daniel2000x0/)
 - 🎮 [Discord](https://discord.com/users/1121550274201399317)
+- 𝕏 [X / Twitter](https://x.com/abeladoorxrj)
 - ✉️ [abel.ordovanegas@hotmail.com](mailto:abel.ordovanegas@hotmail.com)
 - 🐙 [@daniel2000x0](https://github.com/daniel2000x0)
 
-💬 **Looking for backend/full-stack collaborations?** Ping me on [Discord](https://discord.com/users/1121550274201399317) or [LinkedIn](https://www.linkedin.com/in/abel-ordonez-8b7661350).
+💬 **Looking for backend/full-stack collaborations?** Ping me on [Discord](https://discord.com/users/1121550274201399317), [LinkedIn](https://www.linkedin.com/in/abel-ordonez-8b7661350), or [X](https://x.com/abeladoorxrj).
 
 > "A backend system is not just code — it's a design of reliability, scalability and trust."
 
