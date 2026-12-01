@@ -14,7 +14,7 @@
 <a href="https://www.linkedin.com/in/abel-ordonez-8b7661350" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="40" /></a>
 <a href="mailto:abel.ordovanegas@hotmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" width="40" /></a>
 <a href="https://discord.com/users/1121550274201399317" target="_blank"><img src="https://skillicons.dev/icons?i=discord&theme=dark" alt="Discord" width="40" /></a>
-<a href="https://x.com/abeladoorxrj" target="_blank"><img src="https://skillicons.dev/icons?i=x&theme=dark" alt="X / Twitter" width="40" /></a>
+<a href="https://x.com/abeladoorxrj" target="_blank"><img src="https://skillicons.dev/icons?i=x&theme=light" alt="X / Twitter" width="40" /></a>
 
 <img src="https://img.shields.io/badge/Discord-ADD%20ME-e177f0?style=for-the-badge&logo=discord&logoColor=white" alt="Discord add me" />
 
